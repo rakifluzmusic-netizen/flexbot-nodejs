@@ -1,0 +1,23 @@
+{
+  "name": "flexbot",
+  "version": "1.0.0",
+  "description": "Crypto bot which has a future innovation",
+  "keywords": [
+    "bot",
+    "flexbot",
+    "cryptobot",
+    "telegrambot"
+  ],
+  "license": "ISC",
+  "author": "Aditya Zulfikar S",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "dev": "nodemon main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
